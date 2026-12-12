@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>y_mmm的星星罐</title>
+    <script>
+      if (!new URLSearchParams(location.search).has("page")) {
+        location.replace("首页.html" + location.search + location.hash);
+      }
+    </script>
+    <link rel="stylesheet" href="界面.css">
+    <link rel="stylesheet" href="手机布局.css">
+    <link rel="stylesheet" href="项目案例.css">
+    <script src="站点设置.js" defer></script>
+    <script src="文章数据.js" defer></script>
+    <script src="原稿正文.js" defer></script>
+    <script src="作品数据.js" defer></script>
+    <script src="项目案例.js" defer></script>
+    <script src="项目数据.js" defer></script>
+    <script src="界面.js" defer></script>
+    <script src="交互.js" defer></script>
+  </head>
+  <body>
+    <svg class="paper-edge-definitions" width="0" height="0" aria-hidden="true">
+      <defs>
+        <filter id="paper-edge" x="-4%" y="-10%" width="108%" height="120%">
+          <feTurbulence type="fractalNoise" baseFrequency=".035 .16" numOctaves="2" seed="13" result="edge-noise"/>
+          <feDisplacementMap in="SourceGraphic" in2="edge-noise" scale="3.3" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </defs>
+    </svg>
+    <div class="sheet">
+      <div class="background-fill" data-layer="底色" aria-hidden="true"></div>
+      <div class="paper-fibres" data-layer="纸纤维" aria-hidden="true"></div>
+      <img class="corner-decoration" data-layer="左下角彩铅装饰" src="素材/内页左下星星.png" alt="" aria-hidden="true">
+      <header class="topbar" id="topbar"></header>
+      <main id="view"></main>
+    </div>
+  </body>
+</html>
